@@ -22,7 +22,7 @@ public:
 private:
   Mothership &mothership; // REQUIRED
 
-  SeafloorSurvey seafloorSurvey; // OPTIONAL
+  // SeafloorSurvey seafloorSurvey; // OPTIONAL
 
   // int robotsExplored = 0; // EXAMPLE
   // RobotSelector robotSelector; // EXAMPLE
